@@ -1,6 +1,6 @@
  ,.:;!?
 
- Ivanov: 5, 6, 7!
+ Ivanov: 567, 6, 7!
  Tuvalova: 10, 9, 8?
  Arsen: 2, 3, 4.
  Prokuror: 10, 10, 10
